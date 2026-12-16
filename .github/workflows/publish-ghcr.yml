@@ -30,7 +30,7 @@ jobs:
         run: |
           LOADED=$(docker load -i result | sed -n 's/^Loaded image: //p')
           TAG="${LOADED##*:}"
-          docker tag "$LOADED" "ghcr.io/${{ github.repository_owner }}/squid:${TAG}"
-          docker tag "$LOADED" "ghcr.io/${{ github.repository_owner }}/squid:latest"
-          docker push "ghcr.io/${{ github.repository_owner }}/squid:${TAG}"
-          docker push "ghcr.io/${{ github.repository_owner }}/squid:latest"
+          docker tag "$LOADED" "ghcr.io/rogernavelsaker/squid:${TAG}"
+          docker tag "$LOADED" "ghcr.io/rogernavelsaker/squid:latest"
+          docker push "ghcr.io/rogernavelsaker/squid:${TAG}"
+          docker push "ghcr.io/rogernavelsaker/squid:latest"
