@@ -1,4 +1,5 @@
 /result
 /result-*
-.devenv/
 .direnv/
+.den/.cache
+.den/.gc-root
